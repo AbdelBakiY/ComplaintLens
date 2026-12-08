@@ -1,0 +1,6 @@
+modèle,macro_f1,accuracy,minutes
+ModernBERT-base (L5),0.776,0.865,85.0
+RoBERTa-base (L5),0.775,0.865,50.6
+DistilBERT (L5),0.771,0.862,25.6
+BiLSTM + attention (L4),0.766,0.858,8.0
+TF-IDF + SVM réglé (L2),0.763,0.856,0.3

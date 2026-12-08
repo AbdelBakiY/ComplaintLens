@@ -1,0 +1,4 @@
+modèle,macro_f1,accuracy
+Ensemble 3 transformers (moyenne),0.7849,0.8697
+Vote à 4 (3 transformers + SVM),0.7873,0.8704
+ModernBERT seul,0.7761,0.8653

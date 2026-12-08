@@ -1,0 +1,63 @@
+product,issue
+checking_savings,Closing an account
+checking_savings,Managing an account
+checking_savings,Opening an account
+checking_savings,Problem caused by your funds being low
+checking_savings,Problem with a lender or other company charging your account
+credit_card,"Advertising and marketing, including promotional offers"
+credit_card,Closing your account
+credit_card,Credit reporting problem
+credit_card,Fees or interest
+credit_card,Getting a credit card
+credit_card,"Other features, terms, or problems"
+credit_card,Problem when making payments
+credit_card,Problem with a purchase shown on your statement
+credit_card,Struggling to pay your bill
+credit_card,Trouble using your card
+credit_reporting,Credit monitoring or identity theft protection services
+credit_reporting,Improper use of your report
+credit_reporting,Incorrect information on your report
+credit_reporting,Problem with a company's investigation into an existing problem
+credit_reporting,Problem with fraud alerts or security freezes
+credit_reporting,Unable to get your credit report or credit score
+debt_collection,Attempts to collect debt not owed
+debt_collection,Communication tactics
+debt_collection,Electronic communications
+debt_collection,False statements or representation
+debt_collection,Threatened to contact someone or share information improperly
+debt_collection,Took or threatened to take negative or legal action
+debt_collection,Written notification about debt
+money_transfer,Fraud or scam
+money_transfer,"Managing, opening, or closing your mobile wallet account"
+money_transfer,Money was not available when promised
+money_transfer,Other service problem
+money_transfer,Other transaction problem
+money_transfer,Trouble accessing funds in your mobile or digital wallet
+money_transfer,Unauthorized transactions or other transaction problem
+money_transfer,Unexpected or other fees
+mortgage,Applying for a mortgage or refinancing an existing mortgage
+mortgage,Closing on a mortgage
+mortgage,Credit reporting problem
+mortgage,Struggling to pay mortgage
+mortgage,Trouble during payment process
+payday_personal_loan,Charged fees or interest you didn't expect
+payday_personal_loan,Credit reporting problem
+payday_personal_loan,Getting the loan
+payday_personal_loan,Problem when making payments
+payday_personal_loan,Problem with additional add-on products or services
+payday_personal_loan,Problem with the payoff process at the end of the loan
+payday_personal_loan,Struggling to pay your loan
+prepaid_card,Problem getting a card or closing an account
+prepaid_card,Problem with a purchase or transfer
+prepaid_card,Trouble using the card
+prepaid_card,Unexpected or other fees
+student_loan,Credit reporting problem
+student_loan,Dealing with your lender or servicer
+student_loan,Getting a loan
+student_loan,Struggling to repay your loan
+vehicle_loan,Credit reporting problem
+vehicle_loan,Getting a loan or lease
+vehicle_loan,Managing the loan or lease
+vehicle_loan,Problems at the end of the loan or lease
+vehicle_loan,Repossession
+vehicle_loan,Struggling to pay your loan

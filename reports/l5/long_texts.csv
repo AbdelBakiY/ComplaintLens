@@ -1,0 +1,5 @@
+modèle,stratégie,F1 plaintes longues,F1 val complet,écart,IC bas,IC haut
+DistilBERT s43,tête seule (actuel),0.7839,0.7708,0.0,,
+DistilBERT s43,tête + queue,0.8025,0.7725,0.0016,0.0005,0.0028
+DistilBERT s43,découpage (moyenne),0.7979,0.7723,0.0014,0.0,0.0027
+DistilBERT s43,découpage (max),0.7955,0.772,0.0011,-0.0,0.0023
